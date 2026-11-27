@@ -2,6 +2,7 @@
 
 Ce dépôt contient un code source de départ que vous pouvez utiliser pour l'atelier dédié à la documentation de code avec Doxygen. L'objectif de cet atelier est de fournir une introduction complète à Doxygen, un outil de documentation automatique pour les projets logiciels.
 
+https://kyliandrrx.github.io/yabontiap/
 
 ## Installation
 
